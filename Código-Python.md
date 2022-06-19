@@ -12,5 +12,5 @@ Realizamos la interfaz gráfica usando la librería de PyQt5 y la generamos en p
    playBtn.clicked.connect(self.play)```
 
 Pusimos funciones para que se generaran las acciones sin importar si se usaba el mouse para presionar los botones o si se enviaban por medio de el teclado matricial.
-
+Los datos para la lectura del teclado matricial se ponen como b'' ya que el teclado los envía con ese formato y se utitilizan así para poder leerlos y que se ejecuten las funciones a las que corresponden.
 
